@@ -1,2 +1,0 @@
-# Konstruktor-
-Oʻquvchilar uchun
